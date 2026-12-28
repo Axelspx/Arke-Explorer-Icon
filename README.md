@@ -1,3 +1,5 @@
+> **Arke-Explorer-Icon** is a personal fork. On December 28, 2026, this fork changed the Windows app icon to a yellow folder with a brown-orange accent. [Upstream Arke](https://github.com/Koimsurai/Arke)
+
 <p align="center"><img src="crates/app/assets/brand/arke.svg" width="96" alt="Arke logo"></p>
 
 <h1 align="center">Arke</h1>
